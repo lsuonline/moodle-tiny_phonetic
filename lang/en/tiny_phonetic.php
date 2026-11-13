@@ -44,3 +44,5 @@ $string['preview'] = 'Phonetic preview';
 $string['base_symbol'] = 'Base Symbol';
 $string['cursorinfo'] = 'Click a symbol to append it to the composition area. Use the Base Symbol field in the Combining tab to compose diacritics.';
 $string['privacy:metadata'] = 'The tiny_phonetic plugin does not store any personal data.';
+
+$string['phonetic:use'] = 'Use the Phonetic button';

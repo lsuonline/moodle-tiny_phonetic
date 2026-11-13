@@ -25,6 +25,6 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'tiny_phonetic';
-$plugin->version   = 2026041000;
+$plugin->version   = 2026111300;
 $plugin->requires  = 2024100100;
-$plugin->supported = [405, 405];
+$plugin->supported = [405, 503];
